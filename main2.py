@@ -97,3 +97,4 @@ cap.release()
 out.release()
 cv2.destroyAllWindows()
 print("✅ Video saved as 'air_writing_color_tools.mp4'")
+
